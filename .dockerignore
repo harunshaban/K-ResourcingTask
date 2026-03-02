@@ -1,0 +1,15 @@
+**/bin/
+**/obj/
+**/.vs/
+**/.vscode/
+**/.idea/
+**/node_modules/
+*.md
+*.pdf
+.git
+.gitignore
+.claude/
+Claims.Tests/
+docker-compose.yml
+Dockerfile
+.dockerignore
